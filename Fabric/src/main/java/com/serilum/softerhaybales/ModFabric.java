@@ -1,8 +1,8 @@
 package com.serilum.softerhaybales;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveEntityEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveEntityEvents;
 import com.serilum.softerhaybales.events.FallEvent;
 import com.serilum.softerhaybales.util.Reference;
 import net.fabricmc.api.ModInitializer;
