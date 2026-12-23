@@ -8,8 +8,8 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 
 public class FallEvent {
-	public static int onFall(Level world, Entity entity, double d, float g) {
-		if (world.isClientSide()) {
+	public static int onFall(Level level, Entity entity, double d, float g) {
+		if (level.isClientSide()) {
 			return 1;
 		}
 		
@@ -17,8 +17,8 @@ public class FallEvent {
 			return 1;
 		}
 		
-		BlockPos fallpos = entity.blockPosition().below();
-		Block block = world.getBlockState(fallpos).getBlock();
+		BlockPos blockBelowPos = entity.getBlockPosBelowThatAffectsMyMovement();
+		Block block = level.getBlockState(blockBelowPos).getBlock();
 		if (block.equals(Blocks.HAY_BLOCK)) {
 			return 0;
 		}

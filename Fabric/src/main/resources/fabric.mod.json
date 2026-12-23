@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "softerhaybales",
-  "version": "3.6",
+  "version": "3.7",
 
   "name": "Softer Hay Bales",
   "description": "Makes hay bales negate fall damage entirely, Assassin's Creed style.",
@@ -23,7 +23,7 @@
     "fabric-api": "*",
     "minecraft": ">=26.4",
     "java": ">=25",
-    "collective": ">=9.2"
+    "collective": ">=9.8"
   },
 
   "custom": {

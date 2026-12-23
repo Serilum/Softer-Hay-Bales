@@ -6,7 +6,7 @@ iconFile="icon.png"
 
 [[mods]]
 modId="softerhaybales"
-version="3.6"
+version="3.7"
 displayName="Softer Hay Bales"
 displayURL="https://serilum.com/mod/softer-hay-bales"
 authors="Serilum"
@@ -22,7 +22,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.softerhaybales]]
     modId="collective"
     type="required"
-    versionRange="[9.2,)"
+    versionRange="[9.8,)"
     ordering="NONE"
     side="BOTH"
 
